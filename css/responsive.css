@@ -1,0 +1,164 @@
+@media (max-width: 1240px) {
+  .nav-links { gap: 16px; }
+  .nav-links a { font-size: 12px; }
+  .nav-call { display: none; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) 390px; gap: 36px; }
+  .hero-trust { grid-template-columns: repeat(2, 1fr); }
+  .contact-rail { grid-template-columns: 1fr 1fr; }
+  .contact-rail-item:nth-child(2) { border-right: 0; }
+  .contact-rail-item:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.14); }
+  .contact-rail-item { min-height: 78px; }
+}
+@media (max-width: 1024px) {
+  :root { --nav-height: 72px; }
+  .container, .narrow { width: min(calc(100% - 48px), var(--container)); }
+  .section { padding-block: 88px; }
+  .nav-shell { width: calc(100% - 32px); }
+  .nav-links { display: none; }
+  .nav-actions { margin-left: auto; }
+  .nav-call { display: flex; }
+  .menu-toggle { display: flex; }
+  .hero { min-height: auto; padding-top: 140px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-copy { max-width: 700px; padding-bottom: 0; }
+  .hero-media img { object-position: 58% center; }
+  .hero-media::after { background: linear-gradient(90deg, rgba(3,28,28,.9), rgba(3,28,28,.35)), linear-gradient(0deg, rgba(3,28,28,.9), transparent 60%); }
+  .hero .booking-panel { width: min(100%, 680px); }
+  .hero-trust { max-width: 580px; }
+  .contact-rail { margin-top: 36px; }
+  .hero-scroll { display: none; }
+  .about-grid { gap: 48px; }
+  .about-visual { min-height: 500px; }
+  .fleet-grid { grid-template-columns: 1fr; }
+  .fleet-card { display: grid; grid-template-columns: 1fr 1fr; }
+  .fleet-photo { height: 100%; aspect-ratio: auto; }
+  .testimonial-shell { gap: 40px; }
+  .footer-grid { grid-template-columns: 1.3fr .7fr 1fr; }
+  .newsletter { grid-column: 1 / -1; max-width: 520px; }
+  .content-split, .contact-layout { gap: 48px; }
+  .dashboard-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  body { font-size: 16px; }
+  .small, .booking-disclaimer, .form-status, .field-error, .field label, .trip-tab, .booking-panel-head p, .contact-rail-item small, .trust-item, .fleet-label, .capacity, .fleet-note, .price-card-head p, .price-table th, .price-table td, .remarks-list li, .pricing-note, .process-step p, .testimonial-meta strong, .testimonial-meta span, .footer-title, .footer-links a, .footer-contact li, .newsletter p, .form-note, .footer-bottom, .breadcrumbs, .service-tags span, .contact-detail small, .article-meta, .demo-badge, .dashboard-tab, .trip-info p, .status-pill, .data-table th, .data-table td { font-size: 12px; }
+  .container, .narrow { width: calc(100% - 36px); }
+  .section { padding-block: 72px; }
+  .section-sm { padding-block: 56px; }
+  h1 { font-size: clamp(50px, 14vw, 72px); }
+  h2 { font-size: clamp(42px, 11vw, 58px); }
+  .site-header { inset: 8px 0 auto; }
+  .nav-shell { width: calc(100% - 16px); padding: 8px 9px 8px 12px; border-radius: 14px; }
+  .brand-logo { width: 126px; height: 48px; }
+  .brand-tag, .nav-call { display: none; }
+  .nav-actions .btn { min-height: 44px; padding: 10px 15px; font-size: 12px; }
+  .hero { padding: 118px 0 32px; }
+  .hero-media img { object-position: 63% center; }
+  .hero-copy { padding-top: 24px; }
+  .hero h1 { font-size: clamp(54px, 15vw, 76px); }
+  .hero-copy > p:not(.eyebrow) { font-size: 16px; }
+  .hero-trust { margin-top: 30px; padding-top: 22px; }
+  .booking-panel { padding: 22px; border-radius: 18px; }
+  .contact-rail { grid-template-columns: 1fr; border-radius: 14px; }
+  .contact-rail-item { min-height: 74px; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+  .contact-rail-item:nth-child(3) { border-bottom: 1px solid rgba(255,255,255,.14); }
+  .contact-rail-item:last-child { border-bottom: 0; }
+  .section-head { grid-template-columns: 1fr; gap: 20px; margin-bottom: 36px; }
+  .section-head-single, .section-head-center { margin-bottom: 36px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card, .service-card:nth-child(n) { grid-column: auto; min-height: 340px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-visual { min-height: 480px; }
+  .about-visual-main { border-radius: 110px 16px 16px 16px; }
+  .about-stamp { width: 106px; }
+  .check-list { grid-template-columns: 1fr; }
+  .fleet-card { display: block; }
+  .fleet-photo { height: auto; aspect-ratio: 16 / 10; }
+  .fleet-toolbar { align-items: flex-start; flex-direction: column; }
+  .pricing-controls { align-items: stretch; flex-direction: column; }
+  .pricing-tabs, .vehicle-tabs { display: grid; grid-template-columns: 1fr 1fr; }
+  .price-card-head { align-items: flex-start; padding: 22px; }
+  .price-table th, .price-table td { padding: 15px 14px; }
+  .price-table .book-cell { width: 110px; }
+  .price-card[data-vehicle='sedan'] .suv-col, .price-card[data-vehicle='suv'] .sedan-col { display: none; }
+  .price-table .btn { width: 44px; min-height: 44px; padding: 0; font-size: 0; }
+  .price-table .btn .icon { width: 18px; }
+  .price-card-foot { align-items: flex-start; flex-direction: column; padding: 22px; }
+  .tariff-remarks { grid-template-columns: 1fr; gap: 24px; }
+  .remarks-list { grid-template-columns: 1fr; }
+  .feature-row { grid-template-columns: 40px 1fr; gap: 16px; }
+  .feature-row p { grid-column: 2; }
+  .process-line { display: none; }
+  .process-grid { grid-template-columns: 1fr 1fr; gap: 40px 20px; }
+  .testimonial-shell { grid-template-columns: 1fr; }
+  .testimonial-quote { font-size: 34px; }
+  .journey-cta { min-height: 520px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px 28px; }
+  .footer-brand, .newsletter { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; margin-top: 40px; }
+  .inner-hero { min-height: 520px; padding: 150px 0 64px; }
+  .inner-hero h1 { font-size: clamp(52px, 14vw, 76px); }
+  .content-split, .contact-layout { grid-template-columns: 1fr; gap: 36px; }
+  .content-split h2 { position: static; }
+  .service-detail { grid-template-columns: 44px 1fr; gap: 18px; }
+  .service-detail > .btn { grid-column: 2; justify-self: start; }
+  .article-card { grid-template-columns: 1fr; gap: 24px; }
+  .article-card > img { height: 260px; }
+  .form-card, .booking-page-panel { padding: 24px; }
+  .auth-page { grid-template-columns: 1fr; }
+  .auth-visual { display: none; }
+  .auth-panel { padding: 32px 22px; }
+  .auth-box .brand-logo { margin-bottom: 36px; }
+  .dashboard-main { padding-top: 110px; }
+  .dashboard-head { align-items: flex-start; flex-direction: column; }
+  .dashboard-metrics { grid-template-columns: 1fr; }
+  .trip-card { grid-template-columns: auto 1fr; }
+  .trip-card .status-pill { grid-column: 2; justify-self: start; }
+  .table-toolbar { flex-direction: column; }
+  .search-field { width: 100%; }
+  .table-scroll { overflow-x: visible; }
+  .data-table thead { display: none; }
+  .data-table tr { display: grid; grid-template-columns: 1fr; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .data-table td { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; padding: 7px 0; border: 0; }
+  .data-table td::before { color: var(--muted); font-size: 12px; font-weight: 600; }
+  .data-table td:nth-child(1)::before { content: 'Reference'; }
+  .data-table td:nth-child(2)::before { content: 'Customer'; }
+  .data-table td:nth-child(3)::before { content: 'Route'; }
+  .data-table td:nth-child(4)::before { content: 'Vehicle'; }
+  .data-table td:nth-child(5)::before { content: 'Demo status'; }
+  .data-table select { width: 100%; }
+}
+@media (max-width: 480px) {
+  .nav-actions .btn span { display: none; }
+  .nav-actions .btn { width: 44px; padding: 0; }
+  .hero-actions .btn { width: 100%; }
+  .hero-trust { grid-template-columns: 1fr 1fr; gap: 16px 8px; }
+  .trust-item { align-items: flex-start; font-size: 12px; }
+  .trust-item .icon { width: 19px; height: 19px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .full { grid-column: auto; }
+  .trip-tab { font-size: 12px; }
+  .about-visual { min-height: 380px; }
+  .about-visual-inset { border-width: 6px; }
+  .about-stamp { top: 4%; width: 92px; font-size: 12px; }
+  .stats-row { gap: 8px; }
+  .stat strong { font-size: 34px; }
+  .fleet-content { padding: 22px; }
+  .fleet-title-row { flex-direction: column; gap: 8px; }
+  .price-table th:first-child, .price-table td:first-child { width: 47%; }
+  .price-table th, .price-table td { padding: 14px 10px; font-size: 12px; }
+  .price-table .book-cell { width: 58px; }
+  .price-card-head h3 { font-size: 26px; }
+  .process-grid { grid-template-columns: 1fr; }
+  .process-step { display: grid; grid-template-columns: 64px 1fr; column-gap: 18px; text-align: left; }
+  .process-number { width: 64px; height: 64px; grid-row: span 2; margin: 0; }
+  .process-step p { margin: 0; }
+  .testimonial-meta { align-items: flex-start; flex-direction: column; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-brand, .newsletter { grid-column: auto; }
+  .footer-bottom-links { flex-wrap: wrap; }
+  .service-detail { grid-template-columns: 1fr; }
+  .service-detail > .btn { grid-column: auto; }
+  .dashboard-tabs { overflow-x: auto; }
+  .dashboard-tab { white-space: nowrap; }
+  .dash-card { padding: 20px; }
+}

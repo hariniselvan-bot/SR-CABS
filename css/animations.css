@@ -1,0 +1,18 @@
+/* Content remains visible without JavaScript; animation libraries enhance only. */
+.hero-copy, .hero .booking-panel { will-change: transform, opacity; }
+.image-reveal { clip-path: inset(0 0 0 0); }
+.aos-init[data-aos] { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .hero-copy { opacity: 0; transform: translateY(24px) scale(.98); }
+  .js .hero .booking-panel { opacity: 0; transform: translateX(24px) scale(.98); }
+  .js .hero.is-ready .hero-copy { opacity: 1; transform: none; transition: transform .7s ease-out, opacity .55s ease-out; }
+  .js .hero.is-ready .booking-panel { opacity: 1; transform: none; transition: transform .7s .08s ease-out, opacity .55s .08s ease-out; }
+  .float-slow { animation: float-slow 5s ease-in-out infinite alternate; }
+}
+@keyframes float-slow { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; transition-delay: 0ms !important; }
+  .preloader { display: none; }
+  .js .hero-copy, .js .hero .booking-panel { opacity: 1; transform: none; }
+}
