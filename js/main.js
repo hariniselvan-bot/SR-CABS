@@ -4,30 +4,10 @@
 
   const preloader = document.querySelector('[data-preloader]');
   if (preloader) {
-    const progress = preloader.querySelector('[data-load-progress]');
-    let value = 12;
-    function setProgress(next) {
-      value = Math.max(value, next);
-      if (progress) progress.textContent = `${value}%`;
-    }
-    const heroImage = document.querySelector('.hero-media img');
-    if (heroImage && heroImage.decode) heroImage.decode().then(() => setProgress(72)).catch(() => setProgress(72));
-    window.addEventListener('load', () => setProgress(100), { once: true });
-    const started = performance.now();
-    function finish() {
-      const elapsed = performance.now() - started;
-      window.setTimeout(() => {
-        setProgress(100);
-        preloader.classList.add('is-done');
-        preloader.setAttribute('aria-hidden', 'true');
-      }, Math.max(0, 520 - elapsed));
-    }
-    if (document.readyState === 'complete') finish();
-    else window.addEventListener('load', finish, { once: true });
     window.setTimeout(() => {
       preloader.classList.add('is-done');
       preloader.setAttribute('aria-hidden', 'true');
-    }, 1250);
+    }, 800);
   }
 
   document.querySelectorAll('[data-fleet-filter]').forEach(button => {
